@@ -1,0 +1,73 @@
+﻿using Exam12._12;
+using RestSharp;
+using System.Net;
+using System.Text.Json;
+
+using RestSharp.Authenticators;
+using Exam12._12.DTO;
+
+namespace Exam12._12
+{
+    public class Tests
+    {
+        private const string BaseUrl = "http://144.91.123.158:100";
+
+        //acc authentication
+        private const string Username = "BobbyBik";
+        private const string Password = "1234567890";
+
+        private static RestClient _client;
+
+        [OneTimeSetUp]
+        public async Task Authentication()
+        {
+            var loginClient = new RestClient(BaseUrl);
+            var loginRequest = new RestRequest("/api/User/Authentication", Method.Post);
+            loginRequest.AddJsonBody(new { username = Username, password = Password });
+
+
+            loginRequest.AddJsonBody(new
+
+
+            {
+                username = Username,
+                password = Password
+            });
+            RestResponse<AuthenticationDTO> loginResponse = await loginClient.ExecuteAsync<AuthenticationDTO>(loginRequest);
+            Assert.That(loginResponse.StatusCode, Is.EqualTo(HttpStatusCode.OK), "Authentication failed.");
+            Assert.That(loginResponse.Data.AccessToken, Is.Not.Null, "Authentication response is null.");
+
+            using JsonDocument jsonDoc = JsonDocument.Parse(loginResponse.Content);
+            string accessToken = jsonDoc.RootElement.GetProperty("accessToken").GetString();
+            Assert.That(accessToken, Is.Not.Null.And.Not.Empty, "Access token is null or empty.");
+
+            _client = new RestClient(new RestClientOptions(BaseUrl)
+            {
+                Authenticator = new JwtAuthenticator(loginResponse.Data.AccessToken)
+            });
+
+        }
+        // tear down
+        [OneTimeTearDown]
+        public void Dispose()
+        {
+            _client.Dispose();
+        }
+        [Test]
+        public async Task Test1()
+        {
+            var request = new RestRequest("/api/Story/Create", Method.Post);
+            request.AddJsonBody(new StoryDTO
+            {
+                Title = "New test idea",
+                Description = "Idea created by the API test.",
+                Url = "https://example.com/test-idea"
+            });
+             //await client!.ExecuteAsync<ApiResponseDTO>(request);
+            RestResponse<ApiResponseDTO> response = await _client.ExecuteAsync<ApiResponseDTO>(request);
+
+            Assert.That(response.StatusCode, Is.EqualTo(HttpStatusCode.OK));
+            Assert.That(response.Data?.Msg, Is.EqualTo("Successfully created!"));
+        }
+    }
+}
