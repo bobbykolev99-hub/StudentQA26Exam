@@ -7,12 +7,12 @@
       "RelativeMoniker": "D:0:0:{AD48C2C3-3194-4D58-8C33-48032A2615BB}|Exam12.12\\Exam12.12.csproj|solutionrelative:exam12.12\\unittest1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{AD48C2C3-3194-4D58-8C33-48032A2615BB}|Exam12.12\\Exam12.12.csproj|c:\\users\\miran\\source\\repos\\\u043D\u043E\u0432\u0430 \u043F\u0430\u043F\u043A\u0430\\exam12.12\\exam12.12\\dto\\storydto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{AD48C2C3-3194-4D58-8C33-48032A2615BB}|Exam12.12\\Exam12.12.csproj|solutionrelative:exam12.12\\dto\\storydto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{AD48C2C3-3194-4D58-8C33-48032A2615BB}|Exam12.12\\Exam12.12.csproj|c:\\users\\miran\\source\\repos\\\u043D\u043E\u0432\u0430 \u043F\u0430\u043F\u043A\u0430\\exam12.12\\exam12.12\\dto\\authenticationdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{AD48C2C3-3194-4D58-8C33-48032A2615BB}|Exam12.12\\Exam12.12.csproj|solutionrelative:exam12.12\\dto\\authenticationdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AD48C2C3-3194-4D58-8C33-48032A2615BB}|Exam12.12\\Exam12.12.csproj|c:\\users\\miran\\source\\repos\\\u043D\u043E\u0432\u0430 \u043F\u0430\u043F\u043A\u0430\\exam12.12\\exam12.12\\dto\\storydto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AD48C2C3-3194-4D58-8C33-48032A2615BB}|Exam12.12\\Exam12.12.csproj|solutionrelative:exam12.12\\dto\\storydto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{AD48C2C3-3194-4D58-8C33-48032A2615BB}|Exam12.12\\Exam12.12.csproj|c:\\users\\miran\\source\\repos\\\u043D\u043E\u0432\u0430 \u043F\u0430\u043F\u043A\u0430\\exam12.12\\exam12.12\\dto\\apiresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -48,7 +48,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 2,
               "Title": "StoryDTO.cs",
               "DocumentMoniker": "C:\\Users\\miran\\source\\repos\\\u041D\u043E\u0432\u0430 \u043F\u0430\u043F\u043A\u0430\\Exam12.12\\Exam12.12\\DTO\\StoryDTO.cs",
               "RelativeDocumentMoniker": "Exam12.12\\DTO\\StoryDTO.cs",
@@ -65,22 +65,22 @@
               "Title": "UnitTest1.cs",
               "DocumentMoniker": "C:\\Users\\miran\\source\\repos\\\u041D\u043E\u0432\u0430 \u043F\u0430\u043F\u043A\u0430\\Exam12.12\\Exam12.12\\UnitTest1.cs",
               "RelativeDocumentMoniker": "Exam12.12\\UnitTest1.cs",
-              "ToolTip": "C:\\Users\\miran\\source\\repos\\\u041D\u043E\u0432\u0430 \u043F\u0430\u043F\u043A\u0430\\Exam12.12\\Exam12.12\\UnitTest1.cs*",
-              "RelativeToolTip": "Exam12.12\\UnitTest1.cs*",
-              "ViewState": "AgIAACkAAAAAAAAAAAAewEAAAAAYAAAAAAAAAA==",
+              "ToolTip": "C:\\Users\\miran\\source\\repos\\\u041D\u043E\u0432\u0430 \u043F\u0430\u043F\u043A\u0430\\Exam12.12\\Exam12.12\\UnitTest1.cs",
+              "RelativeToolTip": "Exam12.12\\UnitTest1.cs",
+              "ViewState": "AgIAACkAAAAAAAAAAAAewD8AAAA+AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-12T07:15:41.846Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 1,
               "Title": "AuthenticationDTO.cs",
               "DocumentMoniker": "C:\\Users\\miran\\source\\repos\\\u041D\u043E\u0432\u0430 \u043F\u0430\u043F\u043A\u0430\\Exam12.12\\Exam12.12\\DTO\\AuthenticationDTO.cs",
               "RelativeDocumentMoniker": "Exam12.12\\DTO\\AuthenticationDTO.cs",
               "ToolTip": "C:\\Users\\miran\\source\\repos\\\u041D\u043E\u0432\u0430 \u043F\u0430\u043F\u043A\u0430\\Exam12.12\\Exam12.12\\DTO\\AuthenticationDTO.cs",
               "RelativeToolTip": "Exam12.12\\DTO\\AuthenticationDTO.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwA0AAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-12T07:17:16.847Z",
               "EditorCaption": ""
